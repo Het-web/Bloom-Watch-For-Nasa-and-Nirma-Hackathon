@@ -1,0 +1,1 @@
+BloomWatch Model Summary\n========================================\n\nrandom_forest:\n  mse: 0.0116\n  r2: 0.8407\n  mae: 0.0690\n  rmse: 0.1076\n\ngradient_boosting:\n  mse: 0.0059\n  r2: 0.9193\n  mae: 0.0414\n  rmse: 0.0765\n
